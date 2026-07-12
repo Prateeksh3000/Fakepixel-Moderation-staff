@@ -32,21 +32,13 @@ public class ScreenshotUtil {
 
         final boolean wasChatOpen = mc.currentScreen instanceof net.minecraft.client.gui.GuiChat;
 
-        new Thread(new Runnable() {
-            @Override
-            public void run() {
-                try {
-                    Thread.sleep(FakepixelConfig.screenshotDelay);
-                } catch (InterruptedException ignored) {}
+        if (FakepixelConfig.screenshotDelay > 0) {
+            try {
+                Thread.sleep(FakepixelConfig.screenshotDelay);
+            } catch (InterruptedException ignored) {}
+        }
 
-                mc.addScheduledTask(new Runnable() {
-                    @Override
-                    public void run() {
-                        captureInternal(mc, file, wasChatOpen);
-                    }
-                });
-            }
-        }).start();
+        captureInternal(mc, file, wasChatOpen);
 
         return file;
     }
