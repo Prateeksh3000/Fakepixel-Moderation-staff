@@ -31,7 +31,6 @@ public class ScreenshotUtil {
         final File file = new File(screenshotsDir, prefix + timestamp + ".png");
 
         final boolean wasChatOpen = mc.currentScreen instanceof net.minecraft.client.gui.GuiChat;
-        }
 
         new Thread(new Runnable() {
             @Override

@@ -20,7 +20,6 @@ public class ScreenshotHelper {
     public static void takeScreenshot() {
         final Minecraft mc = Minecraft.getMinecraft();
         final boolean chatWasOpen = mc.currentScreen instanceof net.minecraft.client.gui.GuiChat;
-        }
         
         new Thread(new Runnable() {
             @Override
@@ -78,6 +77,5 @@ public class ScreenshotHelper {
             e.printStackTrace();
             mc.thePlayer.addChatMessage(new ChatComponentText("\u00a7cFailed to save screenshot."));
         }
-
-
+    }
 }
