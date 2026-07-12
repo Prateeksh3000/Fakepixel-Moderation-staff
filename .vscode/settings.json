@@ -1,0 +1,14 @@
+{
+    "java.compile.nullAnalysis.mode": "automatic",
+    "java.import.gradle.java.home": "C:/Program Files/Eclipse Adoptium/jdk-8.0.482.8-hotspot",
+    "java.jdt.ls.java.home": "C:/Program Files/Eclipse Adoptium/jdk-8.0.482.8-hotspot",
+    "java.configuration.runtimes": [
+        {
+            "name": "JavaSE-1.8",
+            "path": "C:/Program Files/Eclipse Adoptium/jdk-8.0.482.8-hotspot",
+            "default": true
+        }
+    ],
+    "gradle.javaDebug.cleanOutput": false,
+    "gradle.nestedProjects": false
+}

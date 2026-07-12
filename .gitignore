@@ -1,0 +1,31 @@
+# Gradle
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# IDEs
+.classpath
+.project
+.settings/
+bin/
+eclipse/
+*.iml
+*.iws
+*.ipr
+.idea/
+
+# Run directory
+run/
+logs/
+crash-reports/
+
+# Log files
+*.log
+hs_err_pid*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Tools
+tools/ffmpeg/

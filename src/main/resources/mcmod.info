@@ -1,0 +1,16 @@
+[
+{
+  "modid": "fakepixelmoderation",
+  "name": "Fakepixel-Moderation",
+  "description": "An essential moderation tool designed specifically for staff members of the Fakepixel Minecraft Server. Empowering staff with advanced features to enhance moderation and streamline server management.",
+  "version": "7.1",
+  "mcversion": "1.8.9",
+  "url": "https://github.com/Prateeksh3000/Fakepixel-Moderation",
+  "updateUrl": "",
+  "authorList": ["ClassyCoder"],
+  "credits": "Developed by ClassyCoder, with thanks to the Fakepixel community for their support and feedback.",
+  "logoFile": "logo.png",
+  "screenshots": [],
+  "dependencies": []
+}
+]

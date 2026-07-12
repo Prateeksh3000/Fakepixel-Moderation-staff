@@ -1,0 +1,103 @@
+================================================================================
+                    FAKEPIXEL MODERATION (FM) v8.5 / v1.0
+                         Official Feature Resume
+================================================================================
+
+OVERVIEW
+--------------------------------------------------------------------------------
+Fakepixel Moderation (FM) is a high-performance, enterprise-grade chat 
+moderation and enhancement suite for Minecraft 1.8.9. Designed for efficiency, 
+speed, and depth, FM transforms the chaotic Minecraft chat into a streamlined, 
+actionable, and insightful workspace for staff and enthusiasts alike.
+
+--------------------------------------------------------------------------------
+1. ADVANCED CHAT PIPELINE & VISUAL CLEANUP
+--------------------------------------------------------------------------------
+*   Smart Chat Compaction (Stacking):
+    - Automatically collapses identical consecutive messages into a single line.
+    - Features a dynamic counter (x3, x4) with visual heatcolors (Purple -> Red).
+    - Interactive hovering reveals the exact count of messages suppressed.
+    - Intelligent delimiter detection supports both ':' (Standard) and '>' (Styles).
+*   Live Timestamps:
+    - Injects precise system timestamps [HH:mm:ss] into every message.
+    - Fully toggleable and compatible with all other chat processors.
+*   Formatting Preservation:
+    - Advanced logic ensures all Minecraft color codes (§) and formatting styles 
+      are preserved during compaction and processing.
+
+--------------------------------------------------------------------------------
+2. PROACTIVE MODERATION SUITE (AUTO-DETECTION)
+--------------------------------------------------------------------------------
+*   Abuse Detection Engine:
+    - Real-time regex-based scanning against a database of 120+ pre-configured 
+      keywords (supporting both English and Hindi slang).
+    - Tiered punishment suggestions:
+        * Tier 1 (Common Abuse): Suggests 3-6h mutes.
+        * Tier 2 (Extreme/Slurs): Suggests 40d bans/mutes.
+    - Instant Staff Alerts: Plays audio cues (Note Pling) and displays a 
+      high-priority visual notification.
+*   Anti-Flood & Spam Protection:
+    - Character Repetition Detection: Identifies "aaaaaa" style spam and can 
+      automatically sanitize or block it.
+    - Word Repetition detection: Identifies "hi hi hi" style spam.
+    - Auto-Sanitization: Dynamically shrinks spam to a 3-character threshold 
+      followed by an eye-pleasing "..." (ellipsis).
+*   Violation Flagging System:
+    - Automatically "flags" repeat offenders for Abuse, Spam, or Flood.
+    - Flagged players are highlighted in moderation HUDs for priority oversight.
+
+--------------------------------------------------------------------------------
+3. INTERACTIVE CHAT & QUALITY OF LIFE (QOL)
+--------------------------------------------------------------------------------
+*   Custom Interactive Buttons:
+    - Injects customizable [M] (Mute), [B] (Ban), or [W] (Warn) buttons directly 
+      into chat messages next to player names.
+    - JSON-configured actions allow for one-click punishments or information lookups.
+*   Universal Copy Tool:
+    - Adds a clickable [COPY] tag to every message.
+    - Instantly copies the clean (stripped of color codes) message content to 
+      the system clipboard.
+*   Dynamic Audio Feedback:
+    - High-pitched 'Pling' sounds trigger on critical detections, ensuring staff 
+      never miss a violation even when tabbed out.
+*   Custom Notifications:
+    - Professional "Toast-style" notifications in the bottom-right corner for 
+      real-time alerts without cluttering the main chat.
+
+--------------------------------------------------------------------------------
+4. EXECUTIVE DASHBOARD & REAL-TIME ANALYTICS
+--------------------------------------------------------------------------------
+*   Session Statistics HUD:
+    - Persistent on-screen overlay tracking Mutes, Bans, and Warns for the current session.
+    - Real-time updates as punishments are executed.
+*   Moderation Goals:
+    - Set daily or session targets for moderation actions (e.g., "Goal: 10 Mutes").
+    - Visual progress tracking with "Goal Reached" celebrations and alerts.
+*   Persistent Storage:
+    - All moderation data, violation flags, and statistics are persisted via 
+      highly-optimized JSON storage in the config folder.
+
+--------------------------------------------------------------------------------
+5. SECURITY, STAFF INTEGRATION & CUSTOMIZATION
+--------------------------------------------------------------------------------
+*   Staff Rank Whitelist:
+    - Intelligent rank detection ([MOD], [ADMIN], [HELPER], etc.) prevents 
+      accidental moderation or compaction of staff messages.
+*   Private Channel Filtering:
+    - Automatically ignores messages from private channels (Party, Guild, 
+      Officer, Co-op, DMs) to ensure privacy and prevent false detections.
+*   Advanced Button Editor:
+    - Full in-game GUI support for adding, removing, and editing custom chat buttons.
+*   Hotkeys:
+    - Dedicated keys for screenshots and opening the configuration GUI (Default: J/K).
+
+--------------------------------------------------------------------------------
+6. TECHNICAL EXCELLENCE
+--------------------------------------------------------------------------------
+*   Asynchronous Architecture: Use of Multi-threaded background executors for 
+    file I/O prevents "stutter" or FPS drops during data saves.
+*   Regex Optimization: Patterns are pre-compiled and cached during 
+    initialization for near-zero impact on chat rendering speed.
+*   Memory Efficient: Implements automatic cleanup/purging of old tracking data 
+    every 50 messages to maintain a slim memory footprint.
+================================================================================

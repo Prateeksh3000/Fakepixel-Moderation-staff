@@ -1,0 +1,43 @@
+# Command Messages
+chatmod.command.usage=/chatmod <timestamp|compact|flood>
+chatmod.command.header=§b§l=== Chat Mod Configuration ===
+chatmod.command.feature.usage=§eUsage: /chatmod <feature>
+chatmod.command.feature.available=§7Available features: timestamp, compact, flood
+chatmod.command.feature.unknown=§cUnknown feature: %s
+chatmod.command.timestamp.status=§eTimestamps: %s
+chatmod.command.compact.status=§eChat Compaction: %s
+chatmod.command.flood.status=§eFlood Detection: %s
+chatmod.status.enabled=§a§lENABLED
+chatmod.status.disabled=§c§lDISABLED
+
+# Alerts
+chatmod.alert.abuse.title=§cInappropriate Language Alert!
+chatmod.alert.abuse.message=§ePlayer §a%s §eflagged for §cinappropriate language§e! Use §7‘§b%s§7’§e. Verify context if words like ‘shit, fuck, ass’ are used; mute only if targeted.
+chatmod.alert.flood.title=§cFlood Alert!
+chatmod.alert.flood.message=§ePlayer §a%s §eflagged for §cchat flooding§e!
+
+# Main Config GUI
+chatmod.gui.title=Chat Enhancement Mod Settings
+chatmod.gui.save=Save
+chatmod.gui.cancel=Cancel
+chatmod.gui.compact=Compact Chat: %s
+chatmod.gui.mute=Mute Button: %s
+chatmod.gui.flood=Flood Threshold: %d
+chatmod.gui.highlight=Highlight Color: %s
+chatmod.gui.violation=Violation HUD: %s
+chatmod.gui.stats=Stats HUD: %s
+chatmod.gui.sanitize=Flood Sanitization: %s
+
+# Button Manager GUI
+chatmod.gui.button_manager.title=Chat Button Manager
+chatmod.gui.button_manager.label=Label (e.g. Mute)
+chatmod.gui.button_manager.color=Color Code (0-f)
+chatmod.gui.button_manager.command=Command ({player}, {message})
+chatmod.gui.button_manager.current=§7Current Buttons:
+chatmod.gui.button_manager.mode=Mode: %s
+chatmod.gui.button_manager.mode.suggest=Suggest
+chatmod.gui.button_manager.mode.run=Run
+chatmod.gui.button_manager.add=§aAdd
+chatmod.gui.button_manager.restore=§eRestore
+chatmod.gui.button_manager.done=Done
+chatmod.gui.button_manager.remove=§4Remove
